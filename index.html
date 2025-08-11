@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jogo</title>
+</head>
+<body style="background-color: rgb(198, 198, 198);"><center>
+    <h1 style="color: rgb(216, 18, 18);">Jogo da Forca</h1>
+    <h2>Você tem<div style="color: rgb(235, 6, 6);">6</div>tentativas!</h2>
+    <br>
+    <img src="imagens/forca0.png" id="forca" width="300px">
+    <br>
+    <br>
+    <label id="palavra"></label>
+    <br>
+    <br>
+    Digite aqui uma letra abaixo:
+    <br><br>
+    <input type="text" id="jogador">
+    <button onclick="forquinha()">Tentar</button>
+    <br>
+    <br>
+    Letras usadas: <p id="descarte"></p>
+    <br><br>
+    <div id="resultado"></div>
+    <div id="resposta"></div>
+    <div id="reiniciar"></div>
+</center>
+</body>
+</html>
+<script src="main.js"></script>
